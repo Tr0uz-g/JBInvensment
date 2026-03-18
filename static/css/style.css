@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(rgb(238, 238, 238), rgb(240, 240, 240), rgb(252, 252, 252));
+}
+
+.hero-main {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 42vh;
+    margin-bottom: 15px;
+}
+
+.text-box {
+    padding: 15px;
+    align-content: center;
+}
+
+.hero-img {
+    max-height: 47vh;
+    align-content: center;
+}
+
+.hero-img img {
+    object-fit: cover;
+    min-height: 40vh;
+    width: 100%;
+}
+
+div .img-fluid {
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.footer-box {
+    color: white;
+    background: black;
+    height: 3em;
+}
